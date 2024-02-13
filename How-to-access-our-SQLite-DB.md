@@ -28,4 +28,13 @@ If you want to test on the database directly within the application so that when
 Good luck and let me know if you need any help!
 
 Best,
+
+CS
+
+***
+
+Just as a note, yes, the database is stored locally on each device. We'll be sorting out how to handle all this in the coming days. This is enough to get started on developing our tracking features while me and a few others on our team iron out our database kinks.
+
+Cheers,
+
 CS
