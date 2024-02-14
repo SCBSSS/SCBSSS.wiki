@@ -13,7 +13,7 @@ What you need to do next is locate the Device Manager tab on Android Studio, loc
 
 Then, click Open in Device Explorer in the drop down menu, and then you will see a bunch of files.
 
-The database file is located at this path: /data/data/com.example.scbsss/app_flutter/scbsss_db.db
+The database file is located at this path: /data/data/com.example.scbsss/databases/scbsss_db.db
 
 Right click that file and click 'Save As...'
 
