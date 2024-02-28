@@ -60,7 +60,7 @@ Follow in the following form:
 "curl -X POST http://127.0.0.1:5000/summarize-entry ...
 The first part you see in the picture is a journal entry I made up, and the second part is the output from the OpenAI API, which is the summary of the journal entry I input.
 
-# NOTE
+### NOTE
 Don't use the OpenAI API call too much - the key has a certain amounts of credits on it before it won't allow further use without paying for extra credits for the month. 
 
 Have fun playing with around with it/developing with it, and reach out with any questions if you need anything.
