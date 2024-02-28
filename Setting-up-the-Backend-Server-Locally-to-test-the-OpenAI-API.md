@@ -9,7 +9,7 @@ If on Mac, open your .zshrc, which should be in your '~' root directory. Open it
 
 Insert the line 
 
-"export OPENAI_API_KEY='<api-key-ask-cris-for-this>'" (EXCLUDING THE "s)
+export OPENAI_API_KEY='<api-key-ask-cris-for-this>'
 
 and save + exit the file.
 
