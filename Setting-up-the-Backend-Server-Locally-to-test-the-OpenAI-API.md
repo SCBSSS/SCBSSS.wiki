@@ -50,4 +50,5 @@ Don't use the OpenAI API call too much - the key has a certain amounts of credit
 Have fun playing with around with it/developing with it, and reach out with any questions if you need anything
 
 Worm regards,
+
 CS
